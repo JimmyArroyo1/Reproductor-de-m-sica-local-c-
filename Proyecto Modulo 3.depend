@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1763527597 source:c:\users\losna\downloads\proyecto modulo 3\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<sstream>
+	<vector>
+	<algorithm>
+	<windows.h>
+	<mmsystem.h>
+	<iomanip>
+
